@@ -1,0 +1,75 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Xcode
+# Build generated
+build/
+DerivedData/
+
+# Various settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj/xcuserdata/
+
+# CocoaPods (今回未使用だが念のため)
+Pods/
+*.xcworkspace
+
+# Carthage (今回未使用だが念のため)
+Carthage/Build/
+Carthage/Checkouts/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Archives (Archive 出力先がプロジェクト内に作られた場合)
+*.xcarchive
+*.ipa
+*.app
+
+# Logs
+*.log
+
+# Environment / Secrets（念のため）
+.env
+.env.local
+*.pem
+*.key
+
+# 開発中に作成したバックアップ・誤生成ディレクトリ
+sources/
+QuickTaskMenuBar/Services/
